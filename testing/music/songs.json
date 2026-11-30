@@ -26108,37 +26108,37 @@
   "tune": "stockbridge",
   "w": [
    [
-    "Come, Lord, from a-bove, the  * moun-tains re-move;",
+    "Come, Lord, from a-bove, the moun-tains re-move;",
     "O'er-turn all that hin-ders the course of Thy love,",
     "My bo-som in-spire, en- * kin- * dle the fire,",
     "And wrap my whole soul in the flames of de-sire."
    ],
    [
-    "I lan-guish and pine for the com-fort di-vine,",
+    "I lan-guish and pine for the comfort di-vine,",
     "O when shall I say, My Be-lov-ed is mine?",
     "I've cho-sen the good part, my por- * tion Thou art,",
     "O love, let me find Thee, O God, in my heart!"
    ],
    [
-    "For this my heart sighs, noth-ing else can suf-fice,",
+    "For this my heart sighs, nothing else can suf-fice,",
     "How, Lord, can I pur-chase the pearl of great price?",
     "It can-not be bought; Thou  * know- * est I've naught,",
     "Not an action, a word or a tru-ly good thought."
    ],
    [
-    "But I hear a voice say, with-out money you may",
+    "But I~hear a voice say, with-out money you may",
     "Re-ceive it, who-ev-er hath noth-ing to pay:",
     "Who on Je-sus re-lies, with-out  * money or price,",
     "The pearl of for-give-ness and ho-li-ness buys."
    ],
    [
-    "The bless-ing is free, so,  * Lord let it be;",
+    "The bless-ing is free, so, Lord let it be;",
     "I yield that Thy love should be giv-en to me;",
     "I free-ly re-ceive what Thou free- * ly dost give,",
     "And consent to Thy love, in Thine E-den to live."
    ],
    [
-    "The gift I em-brace, the  * Giv-er I praise,",
+    "The gift I em-brace, the Giv-er I praise,",
     "And as-cribe my sal-va-tion to Je-sus' grace;",
     "It came from a-bove, the  * fore- * taste I prove,",
     "And~I soon shall re-ceive all Thy full-ness of love."
@@ -26169,7 +26169,7 @@
     ]
    ],
    [
-    1153,
+    1145,
     [
      8,
      15,
@@ -26177,7 +26177,7 @@
     ]
    ],
    [
-    826,
+    825,
     [
      5,
      10,
@@ -26186,7 +26186,7 @@
     ]
    ],
    [
-    759,
+    744,
     [
      5,
      10,
@@ -26207,7 +26207,7 @@
     ]
    ],
    [
-    537,
+    565,
     [
      3,
      7,
@@ -26219,39 +26219,37 @@
     ]
    ],
    [
-    482,
+    483,
     [
-     2,
-     4,
-     7,
-     10,
-     13,
-     15,
-     17,
-     20
-    ]
-   ],
-   [
-    391,
-    [
-     2,
-     4,
-     7,
-     9,
-     12,
-     13,
-     15,
-     17,
-     18,
-     20
-    ]
-   ],
-   [
-    362,
-    [
-     2,
      3,
      5,
+     8,
+     11,
+     13,
+     15,
+     17,
+     20
+    ]
+   ],
+   [
+    440,
+    [
+     3,
+     6,
+     8,
+     11,
+     13,
+     15,
+     17,
+     18,
+     20
+    ]
+   ],
+   [
+    392,
+    [
+     2,
+     4,
      7,
      9,
      12,
@@ -26263,7 +26261,23 @@
     ]
    ],
    [
-    346,
+    373,
+    [
+     2,
+     4,
+     7,
+     8,
+     10,
+     12,
+     13,
+     15,
+     17,
+     18,
+     20
+    ]
+   ],
+   [
+    347,
     [
      2,
      3,
@@ -26280,7 +26294,7 @@
     ]
    ],
    [
-    314,
+    332,
     [
      2,
      3,
@@ -26298,7 +26312,7 @@
     ]
    ],
    [
-    301,
+    302,
     [
      2,
      3,
@@ -26317,7 +26331,7 @@
     ]
    ],
    [
-    287,
+    288,
     [
      2,
      3,
@@ -28156,8 +28170,8 @@
    [
     "O has-ten the hour,  * send down from a-bove",
     "The Spir-it of pow-er, of health,  * and of love;",
-    "Of fil-i-al fear,  * of knowl-edge and grace;",
-    "Of wis-dom and prayer,  * of joy  * and of praise."
+    "Of fil-i-al fear, _ of knowl-edge and grace;",
+    "Of wis-dom and pray-er, of joy  * and of praise."
    ],
    [
     "The Spir-it of faith,  * of faith in Thy blood,",
@@ -28184,14 +28198,14 @@
   ],
   "fit": [
    [
-    1374,
+    1354,
     [
      10,
      20
     ]
    ],
    [
-    1082,
+    1085,
     [
      8,
      15,
@@ -28199,7 +28213,7 @@
     ]
    ],
    [
-    748,
+    724,
     [
      5,
      10,
@@ -28208,7 +28222,7 @@
     ]
    ],
    [
-    694,
+    697,
     [
      5,
      9,
@@ -28218,7 +28232,7 @@
     ]
    ],
    [
-    582,
+    565,
     [
      3,
      7,
@@ -28229,7 +28243,19 @@
     ]
    ],
    [
-    447,
+    544,
+    [
+     3,
+     5,
+     8,
+     10,
+     13,
+     17,
+     20
+    ]
+   ],
+   [
+    448,
     [
      3,
      5,
@@ -28242,7 +28268,7 @@
     ]
    ],
    [
-    428,
+    430,
     [
      3,
      6,
@@ -28330,7 +28356,7 @@
     ]
    ],
    [
-    258,
+    256,
     [
      1,
      2,
@@ -33506,13 +33532,13 @@
    [
     "O tell me no more  * of this world's vain store,",
     "The time for such tri-fles with me  * now is o'er:",
-    "A coun-try I've found  * where true joys a-bound,",
+    "A coun-try I've found _ where true joys a-bound,",
     "To dwell I'm de-ter-mined on that  * hap-py ground."
    ],
    [
     "The souls that be-lieve,  * in Je-sus shall live,",
     "And me in that num-ber will Je- * sus re-ceive;",
-    "My soul, don't de-lay—  * He calls thee a-way,",
+    "My soul, don't de-lay— _ He calls thee a-way,",
     "Rise, fol-low thy Sav-iour, and bless  * the glad day."
    ],
    [
@@ -33524,19 +33550,19 @@
    [
     "Great spoils I shall win  * from death, hell and sin,",
     "'Midst out-ward af-flic-tions shall feel  * Christ with-in;",
-    "And when I'm to die,  * re-ceive me, I cry,",
+    "And when I'm to die, _ re-ceive me, I cry,",
     "For Je-sus hath loved me, I can- * not tell why."
    ],
    [
     "But this I do find,  * we two are so joined,",
     "He'll not live in glo-ry and leave  * me be-hind;",
-    "So this is the race  * I'm run-ning through grace,",
+    "So this is the race _ I'm run-ning through grace,",
     "Hence-forth, till ad-mit-ted to see  * my Lord's face."
    ],
    [
     "And now I'm in care,  * my neigh-bors may share",
     "These bless-ings— to seek them will none  * of you dare?",
-    "In bond-age, O why!  * in death will you lie,",
+    "In bond-age, O why! _ in death will you lie,",
     "When one here as-sures you free grace  * is so nigh?"
    ]
   ],
@@ -33719,31 +33745,31 @@
   "tune": "stockbridge",
   "w": [
    [
-    "Be-gone un-ble-lief! my  * Sav-iour is near,",
+    "Be-gone un-ble-lief! my Sav-iour is near,",
     "And for my re-lief will  * sure-ly ap-pear;",
     "By prayer let me wres-tle, and He  * will per-form;",
     "With Christ in the ves-sel, I smile at the storm."
    ],
    [
-    "Though dark be my way, since  * He is my guide,",
+    "Though dark be my way, since He is my guide,",
     "'Tis mine to o-bey, 'tis  * His to pro-vide:",
     "Though cis-terns be bro-ken, and crea- * tures all fail,",
     "The word He has spo-ken shall sure-ly pre-vail."
    ],
    [
-    "His love in time past for- * bids me to think,",
+    "His love in time past for-bids me to think,",
     "He'll leave me at last in  * trou-ble to sink;",
     "Each sweet Eb-en-e-zer I have  * in re-view,",
     "Con-firms His good pleas-ure to help me quite thro'."
    ],
    [
-    "Why should I com-plain of  * want and dis-tress,",
+    "Why should I com-plain of want and dis-tress,",
     "Temp-ta-tion or pain?— He  * told me no less;",
     "The heirs of Sal-va-tion— I know  * from His Word,",
     "Thro' much tri-bu-la-tion must fol-low their Lord."
    ],
    [
-    "Since all that I meet shall  * work for my good,",
+    "Since all that I meet shall work for my good,",
     "The bit-ter is sweet, the  * med-i-cine food;",
     "Tho' pain-ful at pre-sent, 'twill cease  * be-fore long,",
     "And then, O how pleas-ent— the con-que-ror's song!"
@@ -33772,7 +33798,7 @@
     ]
    ],
    [
-    1023,
+    1017,
     [
      8,
      15,
@@ -33780,7 +33806,7 @@
     ]
    ],
    [
-    732,
+    733,
     [
      5,
      10,
@@ -33789,7 +33815,7 @@
     ]
    ],
    [
-    639,
+    618,
     [
      5,
      10,
@@ -33799,7 +33825,7 @@
     ]
    ],
    [
-    503,
+    501,
     [
      3,
      7,
@@ -33835,20 +33861,6 @@
     ]
    ],
    [
-    390,
-    [
-     2,
-     4,
-     7,
-     10,
-     12,
-     13,
-     16,
-     18,
-     20
-    ]
-   ],
-   [
     363,
     [
      2,
@@ -33864,7 +33876,7 @@
     ]
    ],
    [
-    334,
+    315,
     [
      2,
      4,
@@ -52498,7 +52510,7 @@
     "How hap-py the man  * whose heart is set free!",
     "The peo-ple that can  * be joy- * ful in Thee;",
     "Their joy is to walk in the light of Thy face,",
-    "And still they are talk- * ing of  * Je-sus'— grace."
+    "And still they are talk- _ ing of * Je-sus'— grace."
    ],
    [
     "Their dai-ly de-light  * shall be in Thy name;",

@@ -5267,6 +5267,12 @@
   "tune": "tender thought",
   "w": [
    [
+    "When  * I  * sur-vey  * the won-drous cross",
+    "On  * which  * the Prince  * of Glo-ry died,",
+    "My rich-est gain I count but loss,",
+    "And  * pour  * con-tempt  * on all my pride."
+   ],
+   [
     "For- * bid  * it, Lord  * that I should boast,",
     "Save  * in  * the death  * of Christ, my God;",
     "All the vain things that charm me most,",
@@ -5292,13 +5298,14 @@
    ]
   ],
   "n": [
+   "1.",
    "2.",
    "3.",
    "4.",
    "5."
   ],
   "hid": [
-   false,
+   true,
    true,
    true,
    true,
@@ -5306,11 +5313,11 @@
   ],
   "fit": {
    "1": [
-    651,
+    657,
     12
    ],
    "2": [
-    1222,
+    1235,
     12
    ]
   }
@@ -15178,6 +15185,12 @@
   "tune": "memphis",
   "w": [
    [
+    "Why doth the man of rich-es grow",
+    "To in-so-lence and pride,",
+    "To see his wealth and hon-ors flow",
+    "With ev-'ry ris-ing tide?"
+   ],
+   [
     "Why doth he treat the poor with scorn,",
     "Made of the self-same clay;",
     "And boasts, as though his flesh were born",
@@ -15233,6 +15246,7 @@
    ]
   ],
   "n": [
+   "1.",
    "2.",
    "3.",
    "4.",
@@ -15244,7 +15258,7 @@
    "10."
   ],
   "hid": [
-   false,
+   true,
    true,
    true,
    true,
@@ -27728,23 +27742,34 @@
     "Oh, what need-less pain  * we  * bear-  *",
     "All be-cause we do  * not  * car-ry",
     "Ev-'ry-thing to God  * in  * prayer."
+   ],
+   [
+    "Are we weak and heav- * y  * lad-en,",
+    "Cum-bered with a load  * of  * care?",
+    "Pre-cious Sav-iour, still  * our  * ref-uge-",
+    "Take it to the Lord  * in  * prayer;",
+    "Do thy friends de-spise,  * for- * sake thee?",
+    "Take it to the Lord  * in  * prayer;  *",
+    "In His arms He'll take  * and  * shield thee;",
+    "Thou wilt find a so- * lace  * there,"
    ]
   ],
   "n": [
-   "1."
+   "1.",
+   "3."
   ],
   "hid": [
    true,
    false,
-   false
+   true
   ],
   "fit": {
    "1": [
-    465,
+    511,
     12
    ],
    "2": [
-    902,
+    956,
     12
    ]
   }

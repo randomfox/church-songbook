@@ -443,6 +443,12 @@
     "A scep-tre  * in Thy  * hand."
    ],
    [
+    "[Thy Fath and  * Thy  _  * God,",
+    "Hath with-out  * meas-ure  * shed",
+    "His Spir-it,  * like a  * grate-ful  * oil,",
+    "T'~an-oint Thy  * sa-cred  * head.]"
+   ],
+   [
     "[Be-hold, at  * Thy right  * hand",
     "The Gen-tile  * Church is  * seen,",
     "A beau-teous  * bride in  * rich at- * tire,",
@@ -466,6 +472,7 @@
    "2.",
    "3.",
    "4.",
+   "5.",
    "6.",
    "7.",
    "8."
@@ -475,7 +482,7 @@
    true,
    true,
    true,
-   false,
+   true,
    true,
    true,
    true
@@ -3378,6 +3385,12 @@
     "Though all the na-tions known."
    ],
    [
+    "Great Ba-by-lon that  * rules the earth,",
+    "Drunk with the mar-tyrs'  * blood,",
+    "Her  *  * crimes shall speed-i-ly  *  _  * wake",
+    "The fu-ry of our God."
+   ],
+   [
     "The cup of wrath is  * read-y mixed,",
     "And she must drink the  * dregs;",
     "Strong  *  * is the Lord, her Sov- * 'reign  * Judge,",
@@ -3388,18 +3401,19 @@
    "1.",
    "2.",
    "3.",
+   "4.",
    "5."
   ],
   "hid": [
    true,
    true,
    true,
-   false,
+   true,
    true
   ],
   "fit": {
    "1": [
-    677,
+    683,
     12
    ],
    "2": [
@@ -4477,6 +4491,16 @@
     "With swad-dling bands a-round Him."
    ],
    [
+    "On the same night a  * glo-rious light",
+    "To shep-herds there ap-_ peared,",
+    "Bright an-gels came in  * shin-ing flame,",
+    "They saw and great-ly  _ feared:",
+    "The an-gels said— \"Be not a-fraid,",
+    "Al-though we much al-arm you,",
+    "We do ap-pear good news to bear,",
+    "As now we will in-form you."
+   ],
+   [
     "\"The cit-y's name is  * Beth-le-hem",
     "In which God hath ap-point-ed,",
     "This glo-rious morn a  * Sav-iour's born,",
@@ -4521,6 +4545,7 @@
    "1.",
    "2.",
    "3.",
+   "4.",
    "5.",
    "6.",
    "7.",
@@ -4530,7 +4555,7 @@
    true,
    true,
    true,
-   false,
+   true,
    true,
    true,
    true,
@@ -4538,11 +4563,11 @@
   ],
   "fit": {
    "1": [
-    617,
+    630,
     12
    ],
    "2": [
-    1161,
+    1201,
     12
    ]
   }
@@ -4677,6 +4702,12 @@
   "tune": "elkhart",
   "w": [
    [
+    "Hark from on high those bliss-ful strains!",
+    "Whence can such sweet-ness be?",
+    "Have an-_ gels waked their  _ harps,",
+    "With heav'n's own min-strel-sy?"
+   ],
+   [
     "Or do we hear the cher-ub voice",
     "Of in-fant bands, who raise,",
     "Soar-ing from earth, ce-les-tial notes,",
@@ -4714,6 +4745,7 @@
    ]
   ],
   "n": [
+   "1.",
    "2.",
    "3.",
    "4.",
@@ -4722,7 +4754,7 @@
    "7."
   ],
   "hid": [
-   false,
+   true,
    true,
    true,
    true,
@@ -4732,11 +4764,11 @@
   ],
   "fit": {
    "1": [
-    644,
+    671,
     12
    ],
    "2": [
-    1168,
+    1195,
     12
    ]
   }
@@ -5163,6 +5195,18 @@
   "tune": "condescension",
   "w": [
    [
+    "Our life is ev- * er  * on the wing,",
+    "And~death is ev- * er so  * nigh;",
+    "The mo- * ment  * when our lives  * be- * gin,",
+    "We all be- *  *  * gin  * to  * die."
+   ],
+   [
+    "Yet, might-y God,  * our  * fleet-ing days",
+    "Thy ev-er- * last-ing favors share;",
+    "Yet with  * the  * boun-ties of  * Thy  * grace,",
+    "Thou load'st the  *  *  * roll- * ing  * year."
+   ],
+   [
     "'Tis sov-'reign mer- * cy  * finds us food,",
     "And we are  * clothed with  * love;",
     "While grace  * stands  * point-ing out  * the  * road",
@@ -5182,13 +5226,15 @@
    ]
   ],
   "n": [
+   "1.",
+   "2.",
    "3.",
    "4.",
    "5."
   ],
   "hid": [
-   false,
-   false,
+   true,
+   true,
    true,
    true,
    true
@@ -5199,7 +5245,7 @@
     12
    ],
    "2": [
-    1001,
+    1214,
     12
    ]
   }
@@ -5870,6 +5916,20 @@
     "To a-tone for a world that was lost."
    ],
    [
+    "Je- * sus hung bleed-ing! Je-sus hung bleed- * ing,",
+    "Three  * dread-ful hours  * in  _ pain;",
+    "Oh! the sun re-fused to shine,",
+    "when the Maj-es-ty di-vine,",
+    "Was de-rid-ed, in-sult-ed and slain."
+   ],
+   [
+    "Dark- * ness pre-vailed! Dark-ness pre-_  _  * vailed!",
+    "Dark- * ness pre-vailed  * o'er the land,",
+    "Oh, the sol-id rocks were rent,",
+    "thro' cre-a-tion's vast ex-tent,",
+    "When the Jews cru-ci-fied the God-Man."
+   ],
+   [
     "When  * it was fin-ished! When it was fin- * ished,",
     "And  * the a-tone- * ment was made,",
     "He was tak-en by the great,",
@@ -5901,6 +5961,8 @@
   "n": [
    "1.",
    "2.",
+   "3.",
+   "4.",
    "5.",
    "6.",
    "7.",
@@ -5909,8 +5971,8 @@
   "hid": [
    true,
    true,
-   false,
-   false,
+   true,
+   true,
    true,
    true,
    true,
@@ -5918,11 +5980,11 @@
   ],
   "fit": {
    "1": [
-    671,
+    717,
     12
    ],
    "2": [
-    1235,
+    1262,
     12
    ]
   }
@@ -6058,6 +6120,17 @@
   "tune": "mount calvary",
   "w": [
    [
+    "The Son of Man they did be- * tray,",
+    "He  * was con-demned and led  *  * a-way;",
+    "Think, O my soul that mourn-ful  * day,",
+    "Look  * on Mount Cal-va- * ry!",
+    "Be- * hold Him, Lamb- * like, led a- * long,",
+    "Sur- * round-ed by a wick- *  * ed throng,",
+    "Ac-cused by each ly-ing  _  * tongue,",
+    "And  * thus the Lamb of God  *  * was hung",
+    "Up- * on the shame- * ful tree."
+   ],
+   [
     "'Twas thus the glo-rious Suf-f'rer  * stood,",
     "With  * hands and feet nailed to  *  * the wood;",
     "From ev-'ry wound a stream of  * blood",
@@ -6136,6 +6209,7 @@
    ]
   ],
   "n": [
+   "1.",
    "2.",
    "3.",
    "4.",
@@ -6145,7 +6219,7 @@
    "8."
   ],
   "hid": [
-   false,
+   true,
    true,
    true,
    true,
@@ -6156,7 +6230,7 @@
   ],
   "fit": {
    "1": [
-    671,
+    690,
     12
    ],
    "2": [
@@ -7604,6 +7678,16 @@
     "The pen-i-tent then shall ob-tain."
    ],
    [
+    "Thus Pe-ter to in-quir-ing Jews,",
+    "Con-vinced in their hearts as they were;",
+    "Their in-t'rest in Je-sus should lose,",
+    "E-ter-nal dam-na-tion must bear.",
+    "He said that they all should re- * pent,",
+    "Be  * bap-tized in Je-sus' name;  _  *",
+    "Then  * shall His good Spir-it be  * sent,",
+    "They all shall be blest with the same."
+   ],
+   [
     "\"This prom-ise is e-ven to you—",
     "And all that are yet a-far off,",
     "For Je-sus' com-mand we pur-sue,",
@@ -7617,21 +7701,22 @@
   "n": [
    "1.",
    "2.",
+   "3.",
    "4."
   ],
   "hid": [
    true,
    true,
-   false,
+   true,
    true
   ],
   "fit": {
    "1": [
-    577,
+    624,
     12
    ],
    "2": [
-    1089,
+    1121,
     12
    ]
   }
@@ -8560,6 +8645,12 @@
     "This em- * bold-ens  * me to plead;",
     "Af-ter so much mer-cy past,  *",
     "Canst  * Thou  * let  * me sink at last?"
+   ],
+   [
+    "No— I  * must main- * tain my hold,",
+    "'Tis Thy  * good-ness  * makes me bold,",
+    "I can no de-nial take,  _  *",
+    "When  * I  * plead  * for Je-sus' sake."
    ]
   ],
   "n": [
@@ -8568,7 +8659,8 @@
    "3.",
    "4.",
    "5.",
-   "6."
+   "6.",
+   "7."
   ],
   "hid": [
    true,
@@ -8577,11 +8669,11 @@
    true,
    true,
    true,
-   false
+   true
   ],
   "fit": {
    "1": [
-    545,
+    551,
     12
    ],
    "2": [
@@ -9579,6 +9671,12 @@
     "I yield that Thy love should be giv-en to me;",
     "I free-ly re-ceive what Thou free- * ly dost give,",
     "And consent to Thy love, in Thine E-den to live."
+   ],
+   [
+    "The gift I em-brace, the  * Giv-er I praise,",
+    "And as-cribe my sal-va-tion to Je-sus' grace;",
+    "It came from a-bove, the  * fore- * taste I prove,",
+    "And~I soon shall re-ceive all Thy full-ness of love."
    ]
   ],
   "n": [
@@ -9586,7 +9684,8 @@
    "2.",
    "3.",
    "4.",
-   "5."
+   "5.",
+   "6."
   ],
   "hid": [
    true,
@@ -9594,7 +9693,7 @@
    true,
    true,
    true,
-   false
+   true
   ],
   "fit": {
    "1": [
@@ -9602,7 +9701,7 @@
     12
    ],
    "2": [
-    1546,
+    1553,
     12
    ]
   }
@@ -10139,6 +10238,16 @@
     "With Zi-on's sons  * and daugh-ters."
    ],
    [
+    "Sin-ners, hear the Sav-iour's call,",
+    "Con-sid-er what  _ you're  * doing;",
+    "Je-sus Christ can cleanse you all,",
+    "Will you not come  * un-to Him?",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
     "Dy-ing sin-ners, come and try;",
     "These wa-ters will re-vive  * you;",
     "With-out mon-ey come and buy,",
@@ -10189,6 +10298,16 @@
     ""
    ],
    [
+    "The~thief had on-ly time to think,",
+    "And tell the dole-ful sto- * ry:",
+    "Je-sus gave him leave to drink—",
+    "He drank and fled  * to glo-ry.",
+    "",
+    "",
+    "",
+    ""
+   ],
+   [
     "Chris-tians, you can ful-ly tell",
     "The vir-tue of these wa- * ters;",
     "You were once the heirs of hell,",
@@ -10201,23 +10320,25 @@
   ],
   "n": [
    "1.",
+   "2.",
    "3.",
    "4.",
    "5.",
    "6.",
    "7.",
+   "8.",
    "9."
   ],
   "hid": [
    true,
    true,
-   false,
    true,
    true,
    true,
    true,
    true,
-   false,
+   true,
+   true,
    true
   ],
   "s": [
@@ -10232,11 +10353,11 @@
   ],
   "fit": {
    "1": [
-    538,
+    558,
     12
    ],
    "2": [
-    949,
+    962,
     12
    ]
   }
@@ -12388,24 +12509,35 @@
     "My  * soul will re- * spond, To Im-man-uel be giv- * en  *",
     "All glo-ry, all hon-or, all might and do-min-ion,  *",
     "Who  * brought us through  * grace to the E-den of Love."
+   ],
+   [
+    "Then hail, bless-ed state! Hail, ye song-sters of glo-ry!  *",
+    "Ye  * harp-ers of  * bliss, soon I'll meet you a-bove,",
+    "And join your full choir in re-hears-ing the sto-ry,  *",
+    "\"Sal- * va-tion  _  * from sor-row through Je-sus'— Love.\"",
+    "Though pris-oned in earth, yet by an-tic-i-pa- * tion,  *",
+    "Al- * read-y my  * soul feels a sweet pre-li-ba- * tion,  *",
+    "Of joys that a-wait me, when freed from pro-ba-tion:  *",
+    "My  * heart's now in  * heav-en, the E-den of Love."
    ]
   ],
   "n": [
    "1.",
-   "2."
+   "2.",
+   "3."
   ],
   "hid": [
    true,
    true,
-   false
+   true
   ],
   "fit": {
    "1": [
-    929,
+    935,
     12
    ],
    "2": [
-    1745,
+    1752,
     12
    ]
   }
@@ -12432,33 +12564,47 @@
     "And weep  * to the praise  * of the mer- *  * cy I found."
    ],
    [
+    "The door  * of Thy mer- * cy stands o- * pen all day  *",
+    "To~the poor  * and the need- * y who knock  *  * by the way:",
+    "No sin- * ner shall ev- * er be emp-ty sent back,",
+    "Who comes  * seek-ing mer- * cy in Je- *  * sus to-day."
+   ],
+   [
     "Thy mer- * cy in Je- * sus ex-empts  * me from hell;  *",
     "Its glo- * ries I'll sing  * and its won- *  * ders I'll tell:",
     "'Twas Je- * sus, my Friend,  * when He hung on the tree",
     "Who o- * pened the chan- * nel of mer- *  * cy for me."
+   ],
+   [
+    "Great Fa- * ther of mer- * cies! Thy good- * ness I own,  *",
+    "And~the cov- * e-nant love  * of Thy cru- *  * ci-fied Son;",
+    "All praise  * to the Spir- * it, whose whis-per di-vine",
+    "Seals mer- * cy, and par- * don, and righ- *  * teous-ness mine!"
    ]
   ],
   "n": [
    "1.",
    "2.",
    "3.",
-   "5."
+   "4.",
+   "5.",
+   "6."
   ],
   "hid": [
    true,
    true,
    true,
-   false,
    true,
-   false
+   true,
+   true
   ],
   "fit": {
    "1": [
-    783,
+    850,
     12
    ],
    "2": [
-    1474,
+    1620,
     12
    ]
   }
@@ -14349,26 +14495,37 @@
     "Of  * trou-ble and tor-tur-ing pain;  *",
     "It  * ceas-es to flut-ter and  * beat—",
     "It nev-er shall flut-ter a-gain."
+   ],
+   [
+    "The lids he so sel-dom could close,",
+    "By sor-row for-bid-den to sleep,",
+    "Sealed up in e-ter-nal re-pose,",
+    "Have strange-ly for-got-ten to weep;",
+    "These foun-tains can yield no sup- * plies;",
+    "These  * hol-lows from wa-ter are free;  *",
+    "The  * tears are wiped from these  _  * eyes,",
+    "And e-vil they nev-er shall see."
    ]
   ],
   "n": [
    "1.",
    "2.",
-   "3."
+   "3.",
+   "4."
   ],
   "hid": [
    true,
    true,
    true,
-   false
+   true
   ],
   "fit": {
    "1": [
-    577,
+    590,
     12
    ],
    "2": [
-    1068,
+    1095,
     12
    ]
   }
@@ -16010,6 +16167,16 @@
   "tune": "greenfields",
   "w": [
    [
+    "A-way with our sor-row and fear,",
+    "We soon shall re-cov-er our home:",
+    "Thy cit-y of saints shall ap-pear;",
+    "The day of e-ter-ni-ty come.",
+    "From earth we shall quick-ly re-move,",
+    "And mount to our na-tive a-bode;",
+    "The house of our Fa-ther a-bove—",
+    "The place of an-gels and  _ God."
+   ],
+   [
     "Our mourn-ing is all at an end,",
     "When raised by the life-giv-ing Word,",
     "We see the new cit-y de-scend,",
@@ -16051,13 +16218,14 @@
    ]
   ],
   "n": [
+   "1.",
    "2.",
    "3.",
    "4.",
    "5."
   ],
   "hid": [
-   false,
+   true,
    true,
    true,
    true,
@@ -16065,11 +16233,11 @@
   ],
   "fit": {
    "1": [
-    545,
+    551,
     12
    ],
    "2": [
-    995,
+    1028,
     12
    ]
   }
@@ -16398,6 +16566,12 @@
     "Its pu-ri-ty words would de-file;",
     "The heav'ns from His pres-ence fresh beau-ties im-bibe,",
     "And earth is made rich by His smile."
+   ],
+   [
+    "Such is my Be-lov- * ed, in ex-cel-lence bright,",
+    "When pleased, He looks down from a-bove",
+    "(Like the~morn when it breathes from the cham-bers of light),",
+    "And com-forts His peo-ple with love."
    ]
   ],
   "n": [
@@ -16411,7 +16585,8 @@
    "8.",
    "9.",
    "10.",
-   "11."
+   "11.",
+   "12."
   ],
   "hid": [
    true,
@@ -16425,7 +16600,7 @@
    true,
    true,
    true,
-   false
+   true
   ],
   "fit": {
    "1": [
@@ -16433,7 +16608,7 @@
     12
    ],
    "2": [
-    1474,
+    1480,
     12
    ]
   }
@@ -17557,6 +17732,12 @@
     "I'm a mir-a-cle of grace."
    ],
    [
+    "Shout, ye bright  _  * an-gel-ic choir;",
+    "Praise the  * Lamb en-throned a-bove;",
+    "While as- * ton-ish-ed I ad-mire",
+    "God's free grace and bound-less love."
+   ],
+   [
     "That blest mo-ment  * I re-ceived Him",
     "Filled my  * soul with joy and peace.",
     "Love I  * much?— I've much for-giv-en—",
@@ -17568,6 +17749,7 @@
    "2.",
    "3.",
    "4.",
+   "5.",
    "6."
   ],
   "hid": [
@@ -17575,16 +17757,16 @@
    true,
    true,
    true,
-   false,
+   true,
    true
   ],
   "fit": {
    "1": [
-    551,
+    571,
     12
    ],
    "2": [
-    1028,
+    1041,
     12
    ]
   }
@@ -21001,6 +21183,12 @@
   "tune": "uxbridge",
   "w": [
    [
+    "With cheer-ful voic-_ es and sing",
+    "The prais-es of our God and King;",
+    "For He a-lone can minds u-nite,",
+    "And bless with con-ju-gal de-light."
+   ],
+   [
     "O may this pair in-creas-ing find,",
     "Sub-stan-tial pleas-ures of the mind.",
     "Hap-py to-geth-er may they be,",
@@ -21014,21 +21202,22 @@
    ]
   ],
   "n": [
+   "1.",
    "2.",
    "3."
   ],
   "hid": [
-   false,
+   true,
    true,
    true
   ],
   "fit": {
    "1": [
-    531,
+    545,
     12
    ],
    "2": [
-    1015,
+    1049,
     12
    ]
   }
@@ -22097,6 +22286,12 @@
   "tune": "social band",
   "w": [
    [
+    "Fare-well, my breth-ren, the time is  * at  _ hand,",
+    "That we must be part-ed from this  * so-cial band;",
+    "Our se-v'ral en-gage-ments now call  * us a-way,",
+    "Our part-ing is need-ful and we  * must o-bey."
+   ],
+   [
     "Fare-well, my dear breth-ren, fare-well  * for a-while,",
     "We'll soon meet a-gain, if kind Prov- * i-dence smile;",
     "And while we are part-ed and scat- * tered a-broad,",
@@ -22134,6 +22329,7 @@
    ]
   ],
   "n": [
+   "1.",
    "2.",
    "3.",
    "4.",
@@ -22142,7 +22338,7 @@
    "7."
   ],
   "hid": [
-   false,
+   true,
    true,
    true,
    true,
@@ -22152,11 +22348,11 @@
   ],
   "fit": {
    "1": [
-    796,
+    850,
     12
    ],
    "2": [
-    1514,
+    1620,
     12
    ]
   }
@@ -22185,6 +22381,16 @@
     "And shield you from  * all harm."
    ],
    [
+    "I trust you'll pray, both night and  * day,",
+    "And keep your gar- * ments white,",
+    "For you and me, that we may  * be",
+    "The chil-dren of  * the light:",
+    "If you must die first,  * an-on you must,",
+    "The will of God be done;",
+    "I hope the Lord  * will  * you re- * ward,",
+    "With an im-mor- * tal crown."
+   ],
+   [
     "If I'm called home whilst I am  * gone;",
     "In-dulge no tears  * for me;",
     "I hope to sing and praise my  * King,",
@@ -22208,23 +22414,24 @@
   "n": [
    "1.",
    "2.",
+   "3.",
    "4.",
    "5."
   ],
   "hid": [
    true,
    true,
-   false,
+   true,
    true,
    true
   ],
   "fit": {
    "1": [
-    604,
+    611,
     12
    ],
    "2": [
-    983,
+    1015,
     12
    ]
   }
@@ -22748,6 +22955,15 @@
     "",
     "",
     ""
+   ],
+   [
+    "Break the  * tempt-er's fa-tal pow-er,",
+    "Turn the  * ston-y heart to flesh;",
+    "And  _  * be-gin from this good hour,",
+    "To re- * vive Thy work a-fresh.",
+    "",
+    "",
+    ""
    ]
   ],
   "n": [
@@ -22759,7 +22975,8 @@
    "6.",
    "7.",
    "8.",
-   "9."
+   "9.",
+   "10."
   ],
   "hid": [
    true,
@@ -22772,7 +22989,7 @@
    true,
    true,
    true,
-   false
+   true
   ],
   "s": [
    9,
@@ -24072,6 +24289,12 @@
     "Now smiles, and cheers His faint-ing saints;",
     "His coun-te-nance more grace-ful is",
     "Than Leb-an-on with all its trees."
+   ],
+   [
+    "All o-ver glo-rious is my Lord,",
+    "Must be loved and yet a-_ dored!",
+    "His worth if all the na-tions knew,",
+    "Sure the whole world would love Him too!"
    ]
   ],
   "n": [
@@ -24083,7 +24306,8 @@
    "6.",
    "7.",
    "8.",
-   "9."
+   "9.",
+   "10."
   ],
   "hid": [
    true,
@@ -24095,15 +24319,15 @@
    true,
    true,
    true,
-   false
+   true
   ],
   "fit": {
    "1": [
-    630,
+    638,
     12
    ],
    "2": [
-    1188,
+    1208,
     12
    ]
   }
@@ -24701,6 +24925,12 @@
     "Shall end-less woe pre-vent."
    ],
    [
+    "Then see the sor-rows of  * my  * heart,",
+    "Ere it be too  _ late;",
+    "And hear my  * Sav-iour's dy- * ing  * groans,",
+    "To give these sor-rows weight."
+   ],
+   [
     "For nev-er shall my soul  * de- * spair",
     "Her par-don to pro-cure.",
     "Who knows Thine  * on-ly Son  * has  * died,",
@@ -24712,6 +24942,7 @@
    "2.",
    "3.",
    "4.",
+   "5.",
    "6."
   ],
   "hid": [
@@ -24719,16 +24950,16 @@
    true,
    true,
    true,
-   false,
+   true,
    true
   ],
   "fit": {
    "1": [
-    644,
+    664,
     12
    ],
    "2": [
-    1095,
+    1114,
     12
    ]
   }
@@ -28253,6 +28484,12 @@
   "tune": "idumea",
   "w": [
    [
+    "O for death  * of  _  * those,",
+    "Who slum-ber  * in the Lord!",
+    "O be like  * theirs my  * last re- * pose,",
+    "Like theirs my  * last re- * ward."
+   ],
+   [
     "Their bod-ies  * in the  * ground,",
     "In si-lent  * hope may lie,",
     "Till the last  * trum-pet's  * joy-ful  * sound",
@@ -28272,12 +28509,13 @@
    ]
   ],
   "n": [
+   "1.",
    "2.",
    "3.",
    "4."
   ],
   "hid": [
-   false,
+   true,
    true,
    true,
    true
@@ -29442,43 +29680,33 @@
     "Rec-on-ciled in Him to God."
    ],
    [
-    "Oh, for grace our hearts to  * soft- * en!",
+    "When He lived on earth a- * bas- * ed,",
+    "Friend of sin-ners was His name;",
+    "Now a-bove all glo-ry  *  _  * raised,",
+    "He re-joic-es in the same.",
+    "4.~Oh, for  * grace our hearts to soft- * en!",
     "Teach us, Lord, at length to love;",
     "We, a-las! for-get too  * of- * ten,",
-    "What a Friend we have a-bove.",
-    "",
-    "",
-    "",
-    ""
+    "What a Friend we have a-bove."
    ]
   ],
   "n": [
    "1.",
-   "4."
+   "3."
   ],
   "hid": [
    true,
    true,
-   false,
+   true,
    true
-  ],
-  "s": [
-   10,
-   7,
-   10,
-   7,
-   10,
-   7,
-   10,
-   7
   ],
   "fit": {
    "1": [
-    558,
+    590,
     12
    ],
    "2": [
-    995,
+    1055,
     12
    ]
   }

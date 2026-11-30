@@ -4,6 +4,34 @@
   <title>Church Songbook (testing)</title>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- let the phone's own text-size setting reach the page (Chrome on Android) -->
+  <meta name="text-scale" content="scale">
+  <script>
+    // Size of the words and music: the device's text-size setting times the
+    // reader's own choice from the A-/A+ buttons (kept on this device).
+    (function () {
+      var root = document.documentElement, user = 1, sys = 1;
+      try { user = parseFloat(localStorage.getItem("songbook-size")) || 1; } catch (e) {}
+      // iOS only reports its "Larger Text" setting through this system font
+      if (navigator.maxTouchPoints > 0 && window.CSS && CSS.supports("font", "-apple-system-body")) {
+        var probe = document.createElement("div");
+        probe.style.cssText = "font:-apple-system-body;position:absolute;visibility:hidden";
+        root.appendChild(probe);
+        sys = parseFloat(getComputedStyle(probe).fontSize) / 17 || 1;
+        root.removeChild(probe);
+      }
+      window.songbookSize = {
+        steps: [0.85, 1, 1.15, 1.3, 1.5, 1.75, 2],
+        user: user,
+        set: function (v) {
+          this.user = v;
+          root.style.fontSize = (sys * v * 100) + "%";
+          try { localStorage.setItem("songbook-size", v); } catch (e) {}
+        }
+      };
+      root.style.fontSize = (sys * user * 100) + "%";
+    })();
+  </script>
   <meta name="description" content="plain weaverland conference mennonite church songbook">
   <meta name="keyword" content="song, songs, songbook, weaverland conference, weaverland, church, conference">
   <style media="screen">
@@ -31,7 +59,7 @@
   body {
     background-color: var(--bg);
     color: var(--fg);
-    font-size: 12pt;
+    font-size: 1rem; /* follows the size set on <html> above */
     padding-inline: 1em;
   }
   a:link { color: var(--link); }
@@ -66,6 +94,10 @@
     font-size: 1em;
     padding: 2px 8px;
   }
+  #size {
+    white-space: nowrap;
+    margin-left: 0.75em;
+  }
 
   /* Songs. Each song is an <h2 class="song" id="..."> followed by a
      <p class="songs">; the ids are the anchor targets for #25, #A30, etc. */
@@ -88,6 +120,10 @@
   }
   h2.song > .tune {
     margin-left: auto;
+    /* only at large text sizes, where it is wider than the screen itself */
+    flex-shrink: 0;
+    max-width: 100%;
+    white-space: normal;
   }
   h2.song > .meter, h2.song > .tune {
     font-size: 0.65em;
@@ -95,6 +131,7 @@
   }
   h1, h2.section_header {
     text-align: center;
+    overflow-wrap: break-word; /* a long word at a large text size */
   }
   h2.section_header {
     padding-top: 5px;
@@ -121,6 +158,7 @@
   /* If the heading is wider than the lyrics, keep the lyrics centered. */
   .hymn > p.songs {
     width: fit-content;
+    max-width: 100%; /* long lines wrap at large text sizes */
     margin-inline: auto;
   }
   h1, h2.song, h2.section_header {
@@ -311,6 +349,7 @@
     <form id="jump" action="#">
       <label>Go to song <input id="jump-id" type="text" inputmode="text" autocomplete="off" autocapitalize="characters" placeholder="e.g. 25 or A30"></label>
       <button type="submit">Go</button>
+      <span id="size" role="group" aria-label="Size of words and music"><button type="button" id="smaller" aria-label="Smaller words and music">A&minus;</button> <button type="button" id="larger" aria-label="Larger words and music">A+</button></span>
     </form>
     <h1 class="header" id="header">Church Songbook</h1>
     <h2 class="section_header" id="public_worship">PUBLIC WORSHIP</h2>
@@ -17134,15 +17173,19 @@
         var hymn = box.parentNode;
         var avail = hymn.parentNode.clientWidth;
         var fits = Array.isArray(info.fit) ? info.fit : [], pick = null;
+        // the music grows and shrinks with the text size
+        var zoom = parseFloat(getComputedStyle(document.documentElement).fontSize) / 16 || 1;
         // prefer a layout that needs little shrinking; failing that, any that fits
         [GOOD_SCALE, MIN_SCALE].forEach(function (min) {
-          for (var i = 0; !pick && i < fits.length; i++) if (avail / fits[i][0] >= min) pick = fits[i];
+          for (var i = 0; !pick && i < fits.length; i++) if (avail / fits[i][0] >= min * zoom) pick = fits[i];
         });
+        // none fits at this size: the narrowest one, as large as the screen allows
+        if (!pick && fits.length) pick = fits[fits.length - 1];
         var done = !!pick;
         if (pick) {
-          var scale = Math.min(SCALE, avail / pick[0]);
+          var scale = Math.min(SCALE * zoom, avail / pick[0]);
           // lines of equal length, no wider than they need to be
-          hymn.style.width = Math.min(avail, pick[0] * SCALE) + "px";
+          hymn.style.width = Math.min(avail, pick[0] * SCALE * zoom) + "px";
           drawWith(box, buildAbc(res[1], info, 12, pick[1]), scale, hymn.clientWidth / scale);
         }
         if (!done) {
@@ -17233,7 +17276,64 @@
         io.observe(box);
       });
       settle(); // the placeholders moved the jump target
+      // Staves already drawn are redrawn (as they come near the screen) when
+      // the size or the window width changes, so their lines re-break to fit.
+      redraw = function () {
+        document.querySelectorAll(".score").forEach(function (box) {
+          if (box._drawn) { io.unobserve(box); io.observe(box); }
+        });
+      };
     }).catch(function () {});
+
+    var redraw = function () {};
+
+    // Keep the reader's place while everything changes height: the song at
+    // the top of the screen stays there, at the same point through its length.
+    function keepPlace(change) {
+      var hymns = document.querySelectorAll(".hymn"), at = null, frac = 0, live = true;
+      for (var i = 0; i < hymns.length && !at; i++) {
+        var r = hymns[i].getBoundingClientRect();
+        if (r.bottom > 60) { at = hymns[i]; frac = (60 - r.top) / r.height; }
+      }
+      change();
+      if (!at || window.scrollY < 5) return;
+      function fix() {
+        if (!live) return;
+        var r = at.getBoundingClientRect();
+        window.scrollBy(0, r.top + frac * r.height - 60);
+      }
+      function stop() { live = false; }
+      ["wheel", "touchstart", "keydown", "mousedown"].forEach(function (ev) {
+        window.addEventListener(ev, stop, { passive: true, once: true });
+      });
+      fix();
+      [80, 300, 700, 1200].forEach(function (ms) { setTimeout(fix, ms); });
+      setTimeout(stop, 1300);
+    }
+
+    var size = window.songbookSize, smaller = document.getElementById("smaller"), larger = document.getElementById("larger");
+    function step(by) {
+      var steps = size.steps, i = 0;
+      steps.forEach(function (v, k) { if (Math.abs(v - size.user) < Math.abs(steps[i] - size.user)) i = k; });
+      i = Math.max(0, Math.min(steps.length - 1, i + by));
+      if (by) keepPlace(function () { size.set(steps[i]); redraw(); });
+      smaller.disabled = i === 0;
+      larger.disabled = i === steps.length - 1;
+    }
+    smaller.addEventListener("click", function () { step(-1); });
+    larger.addEventListener("click", function () { step(1); });
+    step(0);
+
+    // turning the phone or zooming the browser changes the width to fill
+    var lastWidth = window.innerWidth, resizeTimer = 0;
+    window.addEventListener("resize", function () {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(function () {
+        if (window.innerWidth === lastWidth) return;
+        lastWidth = window.innerWidth;
+        keepPlace(redraw);
+      }, 200);
+    });
   })();
 </script>
 </body>

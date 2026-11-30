@@ -17056,38 +17056,73 @@
       ABCJS.renderAbc(box, abc, opts);
     }
 
-    // Build the ABC text. The tune file has one music line per phrase; they
-    // are grouped "perLine" phrases to a staff line (2 = the printed tune's own
-    // lines, 1 = one phrase per line, 0 = everything on one line for the
-    // library to re-break). Whole groups mean every line has the same length.
-    function buildAbc(tuneText, info, font, perLine) {
+    // Split a tune into the pieces a staff line may be built from: a piece
+    // ends at each barline and at the end of each phrase (the tune file has one
+    // line per phrase). Each verse becomes one syllable per note.
+    function parseTune(tuneText, info) {
       var lines = tuneText.split("\n").filter(function (l) { return l.trim(); });
       var header = lines.filter(function (l) { return /^[A-Za-z]:/.test(l) && !/^T:/.test(l); });
       var music = lines.filter(function (l) { return !/^[A-Za-z]:/.test(l); });
-      var g = perLine || music.length;
+      var atoms = [], phrases = [];
+      music.forEach(function (l) {
+        var total = 0, first = atoms.length;
+        (l.match(/[^|]*\|\]?|[^|]+$/g) || []).forEach(function (m) {
+          // grace notes and inline fields carry no syllable; a chord carries one
+          var n = (m.replace(/\{[^}]*\}|\[[A-Za-z]:[^\]]*\]/g, "").replace(/\[[^\]]*\]/g, "C").match(/[A-Ga-g]/g) || []).length;
+          if (!n && atoms.length > first) atoms[atoms.length - 1].m += m;
+          else atoms.push({ m: m.trim(), n: n });
+          total += n;
+        });
+        atoms[atoms.length - 1].end = true;
+        phrases.push(total);
+      });
+      var verses = info.w.map(function (w) {
+        var out = [];
+        phrases.forEach(function (n, k) {
+          // "*" leaves the notes of a phrase this verse does not sing empty
+          var t = w[k] ? w[k].trim().split(/\s+/).reduce(function (a, c) { return a.concat(c.match(/[^-]+-?|-/g)); }, []) : [];
+          while (t.length < n) t.push("*");
+          out = out.concat(t.slice(0, n));
+        });
+        return out;
+      });
+      return { header: header, atoms: atoms, verses: verses, phrases: phrases.length };
+    }
+
+    // Build the ABC text. "breaks" lists the piece each staff line ends after;
+    // without it everything goes on one line for the library to re-break.
+    function buildAbc(tuneText, info, font, breaks) {
+      var P = parseTune(tuneText, info);
       // vocalspace < 0 pulls the words up close under the staff
       var abc = "%%vocalspace -4\n%%vocalfont Times " + font + "\n" +
-        (perLine ? "%%stretchlast 1\n" : "") + header.join("\n") + "\n";
-      for (var start = 0; start < music.length; start += g) {
-        abc += music.slice(start, start + g).join(" ") + "\n";
-        info.w.forEach(function (w, i) {
-          // "*" leaves the notes of a phrase this verse does not sing empty
-          var words = w.slice(start, start + g).map(function (t, k) {
-            return t || new Array((info.s || [])[start + k] + 1).join("* ");
-          }).join(" ");
-          abc += "w: " + (start === 0 && info.n[i] ? info.n[i] + "~" : "") + words + "\n";
+        (breaks ? "%%stretchlast 1\n" : "") + P.header.join("\n") + "\n";
+      var a = 0, t = 0;
+      (breaks || [P.atoms.length]).forEach(function (end) {
+        var m = [], n = 0;
+        for (; a < end; a++) { m.push(P.atoms[a].m); n += P.atoms[a].n; }
+        abc += m.join(" ") + "\n";
+        P.verses.forEach(function (v, i) {
+          var toks = v.slice(t, t + n), words = "";
+          toks.forEach(function (x, q) {
+            words += x + (/-$/.test(x) && toks[q + 1] && !/^[*_]$/.test(toks[q + 1]) ? "" : " ");
+          });
+          // the verse number leads every line, so the eye can find its place
+          var num = info.n[i] && toks.length && !/^[*_]$/.test(toks[0]) && (breaks || t === 0);
+          abc += "w: " + (num ? info.n[i] + "~" : "") + words + "\n";
         });
-      }
+        t += n;
+      });
       return abc;
     }
 
     // Spacing is tuned per song (see "fit" and "sp" in music/songs.json).
-    //  fit: per grouping (2 or 1 phrases to a line), [staff width, lyric size]
-    //       at which that layout sets cleanly. The widest grouping that fits
-    //       the screen is used (the staff may shrink a little to fit).
-    //  sp:  fallback for narrow screens, where lines must be re-broken. Per
+    //  fit: layouts from fewest staff lines to most, each [staff width, breaks]:
+    //       the width at which it sets cleanly and where its lines end. Lines
+    //       are balanced so each carries about the same amount of music. The
+    //       one with the fewest lines that fits the screen is used.
+    //  sp:  fallback when none fits, where the library re-breaks the lines. Per
     //       width band: [minSpacing, maxSpacing, measures per line, lyric size].
-    var SCALE = 0.85, MIN_SCALE = 0.68;
+    var SCALE = 0.85, GOOD_SCALE = 0.78, MIN_SCALE = 0.68;
     function band(width) {
       return width < 480 ? "narrow" : width < 760 ? "mid" : width < 900 ? "wide" : "xwide";
     }
@@ -17098,22 +17133,23 @@
         if (box._info !== info) return; // switched again while loading
         var hymn = box.parentNode;
         var avail = hymn.parentNode.clientWidth;
-        var done = false;
-        ["2", "1"].forEach(function (g) {
-          var fit = info.fit && info.fit[g];
-          if (done || !fit) return;
-          var scale = Math.min(SCALE, avail / fit[0]);
-          if (scale < MIN_SCALE) return;
-          // lines of equal length, no wider than they need to be
-          hymn.style.width = Math.min(avail, fit[0] * SCALE) + "px";
-          drawWith(box, buildAbc(res[1], info, fit[1], +g), scale, hymn.clientWidth / scale);
-          done = true;
+        var fits = Array.isArray(info.fit) ? info.fit : [], pick = null;
+        // prefer a layout that needs little shrinking; failing that, any that fits
+        [GOOD_SCALE, MIN_SCALE].forEach(function (min) {
+          for (var i = 0; !pick && i < fits.length; i++) if (avail / fits[i][0] >= min) pick = fits[i];
         });
+        var done = !!pick;
+        if (pick) {
+          var scale = Math.min(SCALE, avail / pick[0]);
+          // lines of equal length, no wider than they need to be
+          hymn.style.width = Math.min(avail, pick[0] * SCALE) + "px";
+          drawWith(box, buildAbc(res[1], info, 12, pick[1]), scale, hymn.clientWidth / scale);
+        }
         if (!done) {
           var b = band(avail), narrow = b === "narrow";
           var sp = (info.sp && info.sp[b]) || DEFAULT_SP[b];
           hymn.style.width = "";
-          drawWith(box, buildAbc(res[1], info, sp[3], 0), narrow ? 0.7 : SCALE, box.clientWidth / (narrow ? 0.7 : SCALE),
+          drawWith(box, buildAbc(res[1], info, sp[3], null), narrow ? 0.7 : SCALE, box.clientWidth / (narrow ? 0.7 : SCALE),
             { minSpacing: sp[0], maxSpacing: sp[1], preferredMeasuresPerLine: sp[2] });
         }
         box._drawn = true;
